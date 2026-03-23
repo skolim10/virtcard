@@ -1,0 +1,160 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,300,400&display=swap');
+
+.cards-section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Satoshi", sans-serif;
+}
+
+.cards-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.cards-search {
+  width: 280px;
+  padding: 12px 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.cards-filters {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 10px 18px;
+  background: #f5f5f5;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.filter-btn--active {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* --- KARTA --- */
+.card {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* --- BANER 2:1 --- */
+.card-banner {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  background: #d9d9d9; /* placeholder */
+  background-size: cover;
+  background-position: center;
+}
+
+/* --- DOLNA CZĘŚĆ KARTY --- */
+.card-content {
+  display: flex;
+  gap: 10px;
+  padding: 10px 12px;
+  align-items: flex-start;
+  background: #fff;
+}
+
+/* --- LOGO 100x100 --- */
+.card-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* --- TEKST --- */
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1;
+  min-width: 120px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: -1px;
+  white-space: normal;
+}
+
+.card-category {
+  font-size: 14px;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  margin-top: 10px;
+}
+
+.cards-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #777;
+  padding: 20px 0;
+}
+@media (max-width: 1255px) and (min-width: 1135px) {
+  .card-title {
+    font-size: 16px;
+  }
+  .card-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .card-category {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .card-title {
+    font-size: 16px;
+    margin-bottom: 1px; /* jeszcze ciaśniej na mobile */
+  }
+
+  .card-category {
+    font-size: 12px;
+  }
+
+  .card-content {
+    padding: 10px 12px; /* ciaśniej, ale nadal czytelnie */
+  }
+
+  .card-logo {
+    width: 80px;
+    height: 80px;
+  }
+}
+
